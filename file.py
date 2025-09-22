@@ -5,3 +5,5 @@ print("good day")
 print("New feature")
 print("Kill the girlfirend")
 print("New feature 5")
+for y in range(20,25):
+    print(y)
